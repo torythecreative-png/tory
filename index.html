@@ -9,16 +9,136 @@
     <body>
         <header class="navigation">
               <!-- image with src and alt -->
-            <div class="logo"><img src="tory logo.png" alt="Tory's Cuisine"width="50"></div>
+            <div class="logo"><a href="index.html"></a><img src="logo.png" alt="Tory Cuisine"width="50"></div>
             <!--Mobile Menu Toggle Button-->
             <button class="menu-top"id="menu-top">&#9776;</button>
             <nav class="nav-links">
-                <a href="#">Home</a>
-                <a href="#">About</a>
-                <a href="#">Services</a> 
-                <a href="#">Contact</a>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a> 
+                <a href="contact.html">Contact</a>
+                <a href="product.html">Products</a>
             </nav>
         </header>
+        <!-- Hero section -->
+        <section class="simple-section" id="simple-section">
+            <div class="container">
+                <h2>A Taste of France in Lagos?<h2>
+                <p>The Best French Cuisine in Lagos,Nigeria
+                </p>
+                <a href="product.html" class="btn" style="font-size: large;">Order here</a>
+            </div>
+        </section>
+        <!-- carousel section -->
+         <section class="carousel">
+            <h2 class="carousel title">Our Dishes</h2>
+
+            <div class="carousel-wrapper">
+                <!--scrollable cards container -->
+                <div class="cards-container" id="cardscontainer">
+
+                    <a href="#" class="cards">
+                        <img src="pancakes.jpg" alt="pancakes">
+                        <div class="card-overlay">
+                            <span>Fluffy Pancakes</span>
+                        </div>
+                    </a>
+                    
+                    <a href="#" class="cards">
+                         <img src="macarons.jpg" alt="macarons">
+                        <div class="card-overlay">
+                            <span>macarons</span>
+                        </div>
+                    </a>
+
+                    <a href="#" class="cards">
+                         <img src="cake.jpg" alt="cake">
+                        <div class="card-overlay">
+                            <span>Cakes</span>
+                        </div>
+                    </a>
+
+                      <a href="#" class="cards">
+                         <img src="croissantt.jpg" alt="croissant">
+                        <div class="card-overlay">
+                            <span>Croissant</span>
+                        </div>
+                    </a>
+
+                    <!-- next arrow button -->
+                     <button class="next btn" id="nextbtn" aria-label="scroll-right">&#10095;</button>
+                </div>
+            </div>
+         </section>
+        <!-- About section -->
+        <section class="second-section">
+            <div class="about-heading">
+            <h2>About L'Eclat</h2>
+            </div>
+            <div class="box-section">
+                <div class="box">
+                    <h3>Every Palate deserves a taste ... </h3>
+                    <p>Tucked in the vibrant heart of Ikoyi, L’Éclat brings the magic of French cooking to Lagos in a warm, radiant setting.<br>From sunlit mornings filled with golden, flaky pastries and comforting breakfasts to enchanting evenings of artfully crafted dinners, every visit is a celebration of flavor. Using the freshest ingredients, we turn every dish into a joyful experience meant to awaken your senses and delight every craving leaving you with memories long after the last bite.</br></p>
+                    <p>Dreaming of a vibrant weekend outing or a joyful family feast? Save your table ahead of time and let our kitchen delight you with a special surprise. Gather the people you love most, book your spot today, and step into an unforgettable celebration of flavor.
+                    </p>
+                    <a href="about.html" class="btnrv">Book a reservation </a>
+                </div>
+                <div class="img-section">
+                <img src="french dish.png" alt="paris in lagos"width="500">
+                </div>
+            </div>
+        </section>
+        <!-- Services section -->
+          <section class="services">
+            <div class="text-sec">
+              <h3>Our Menu</h3>
+              <p>Refine your taste with a whole new experience...</p>
+            </div>
+
+            <div class="card-sec" style="display: flex;">
+              <div class="card">
+                <h3>S'il vous plait platter</h3>
+                <p>Experience a taste like never before...</p>
+              </div>
+
+              <div class="card">
+               <h3>Desserts & Sweets</h3>
+              <p>Experience our Taste</p>
+              </div>
+
+              <div class="card">
+                <h3>Coffee Call</h3>
+                <p>Experience a taste like never before...</p>
+              </div>
+              <div>
+                <a href="services.html" class="btn"><b>EXPLORE</b></a>
+              </div>
+
+              </div>
+            </section>
+              <!-- FORM SECTION -->
+               <section class="form-section">
+                  <div class="contact">
+              <h3>Contact Us</h3>
+              <p>We are just a click away.<br> Click 'submit' with details of your enquiry and we'll send a response back.</p>
+            </div>
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="1fa8e843-a5be-4245-8473-baa8f6da7612">
+                    <input type="text"Placeholder="Name" required>
+                     <input type="email"Placeholder="Email" required>
+                       <textarea name="message"Placeholder="Message" required></textarea>
+                       <button type="submit">submit</button>
+                </form>
+                <div class="form-image">
+                    <img src="family.jpg"alt="Menu" width="300">
+                </div>
+               </section>
+                <Footer>
+                    <span>&copy; 2026 My Website. All rights reserved.</span>
+                    <span>facebook</span>
+                    <span>twitter</span>
+                    <span>instagram</span>
+                </Footer>
         <script src="index.js">
         </script>
     </body>

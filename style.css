@@ -7,13 +7,18 @@
     display:flex;
     justify-content:space-between;
     align-items: center;
-    background: goldenrod;
+    background-color: goldenrod;
     padding: 1rem 2rem;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-    position: relative;
+    position: fixed;
+    width:100%;
 }
-.logo{ font-weight: bold; font-size: 1.2rem;color: brown;
-}
+.logo{ 
+    font-weight: bold; 
+    font-size: 1.2rem;
+    color: brown;
+
+}   
 .nav-links{
     display:flex;
     gap: 1.5rem;
@@ -37,12 +42,250 @@
     cursor: pointer;
     font-size: 1.5rem;
     color: beige;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .menu-top:hover {
     color: darkred;
     background-color: beige;
 }
+.carousel{
+    max-width: auto;
+    margin:0 auto;
+    border: 1px solid #e2e2e2;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: bisque;
+}
+.carousel h2{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: black;
+}
+.carousel-wrapper{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.cards-container{
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    /* hide scrollbar from firefox % IE */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+/* Hide scrollbar for Chrome, Safari and Opera */
+.cards-container::-webkit-scrollbar {
+     display: none;
+}
+.cards{
+    position: relative;
+    flex: 0 0 240px;
+    height: 160px;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    display:block ;
+}
+.cards img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.cards:hover img{
+    transform: scale(1.05);
+}
+/* dark botttom gfradient for text readability */
+.card-overlay{
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 50%);
+    display: flex;
+    align-items: flex-end;
+    padding: 14px;
+}
+.card-overlay span{
+    color: bisque;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.2;
+}
+/* floating right button */
+.next-btn{
+    position: absolute;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    font-size: 14px;
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, transform 0.2s;
+}
+.next-btn:hover {
+    background: #ffffff;
+    transform: scale(1.08);
+}
+
+.services{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(dishes.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center ;
+    min-height: 85vh;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit,minmax (250px, 1fr));
+    display: grid;
+    justify-content: center;
+    gap: 28px;
+    background-color: rgb(122, 25, 25);
+    padding: 2rem 5%; 
+    margin-bottom:12px;
+   
+}
+.services > h3,
+.services > p {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+.text-sec h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-style: normal;
+    text-decoration:wavy underline;
+    text-decoration-color: bisque;
+    text-decoration-thickness: 3px;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: bisque;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    margin-bottom: 5px;
+    line-height: 1.1; 
+    }
+.text-sec p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    font-style: oblique;
+    color: rgb(228, 170, 129);
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+    max-width: 60ch;
+    text-align: center;
+    margin: 0 0 32px 0;
+    line-height: 1.5;
+}
+.card-sec{
+    padding-bottom: 100px;
+    
+     
+}
+
+.card{
+ border: 2px solid rgb(122, 25, 25);
+ border-radius: 20px;
+ background-color: rgba(102, 123, 255, 0.15);
+ border-bottom: 50px;
+ 
+ 
+}
+.card h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(216, 188, 154);
+    padding-bottom: 10px;
+    text-decoration: underline double; 
+    text-decoration-color: darkred;   
+}
+.card p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    color: blanchedalmond;
+}
+
+.form-section{
+    padding: 2rem 5%;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    min-height: 45vh;
+    width: 100%;
+}
+.form-section form,
+.form-image{
+    /* Take 50% width minus gap on wide screens, stacks at 100% below 300px */
+    flex: 1 1 300px;
+}
+.form-section{
+    background-color: firebrick;
+}
+.form-section form{
+    border: 3px solid rgba(255, 233, 38, 0.842);
+    border-radius: 10px;
+}
+.form-section button{
+    background-color: darkorange;
+    border: 3px solid rgba(199, 145, 145, 0.5);
+ 
+
+}
+
+.form-section input,
+.form-section textarea,
+.form-section button{
+    width: 100%;
+    padding: 0.75rem;
+    font: 1rem;
+   
+}
+.contact h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-style: normal;
+    text-decoration:wavy underline;
+    text-decoration-color: bisque;
+    text-decoration-thickness: 3px;
+    margin-bottom: 12px;
+    font-weight: 700;
+    color: bisque;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    margin-bottom: 5px;
+    line-height: 1.1;    
+}
+.contact p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    font-style: oblique;
+    color: rgb(228, 170, 129);
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+    max-width: 60ch;
+    text-align: center;
+    margin: 0 0 32px 0;
+    line-height: 1.5;
+}
+/* 3. footer section  wraps cleanly on smaller screen) */
+footer{
+    background-color: goldenrod;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+   
 
 /* Responsiveness styles for mobile screens */
 @media (max-width:768px){
@@ -65,3 +308,183 @@
         display:flex
     }
 }
+/* mobile default */
+    .simple-section{
+        background-size: cover;
+        background-position: 100% bottom;
+        background-repeat: no-repeat;
+        animation: heroSlideshow 10s infinite;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        min-height: 85vh;
+        width: 100%;
+        padding: 40px 20px;
+    }
+    @keyframes heroSlideshow {
+        0%, 40% {
+            background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(france\ food.jpg);
+        }
+        40%, 70%{
+            background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Chef\ Plating\ Dish.jpg);
+        }
+        70%, 100% {
+            background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(chefs.jpg);
+        }
+    }
+    .simple-section h2{
+        font-family: 'Times New Roman', Times, serif;
+        font-size: clamp(2.8rem, 7vw, 5.5rem);
+        font-style: oblique;
+        font-weight: 500;
+        color: moccasin;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+        margin-bottom: 12px;
+        line-height: 1.1;
+    }
+    .simple-section p{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: clamp(1rem, 2.5vw, 1.25rem);
+        color: mistyrose;
+        text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.8);
+        padding-bottom: 32px;
+    }
+    .btn{
+        font-family: sans-serif;
+        font-weight: 600;
+        color: brown;
+        font-style: normal;
+        text-decoration: none;
+        background-color: moccasin;
+        border-radius: 5px;
+        padding: 10px 20px;
+        cursor: pointer;
+        transition: background-color 0.3s ease, color 0.3s ease;
+
+    }
+    .btn:hover{
+        background-color: goldenrod;
+        color: moccasin;
+    }
+    /* Desktop Adjustments */
+@media (min-width: 768px) {
+    .simple-section {
+        background-position: 100% 90%;
+        min-height: 92vh;
+        background-size: cover;
+  }
+}  
+    .second-section{
+        
+        background-color: beige;
+        justify-content:space-between;
+        align-items: center;
+        gap: 24px;;
+        min-height: 85vh;
+        width: 100%;
+        padding: 40px 20px 9px 20px;
+        border: 5px solid maroon;
+        border-left-style: hidden;
+        border-right-style: hidden;
+        border-radius: 20px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+    .box-section{
+         display:flex;
+        flex-direction: row;
+    }
+    .box-section h3{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size: 30px;
+        font-weight: 700;
+        text-shadow: 1px 1px 4px rgba(139, 106, 106, 0.5);
+        margin-bottom: 30px;
+        font-style: oblique;
+    }
+   
+    .box{
+        text-align: left;
+        flex: 1;
+        padding:80px ;
+        border: ;
+       
+    }
+    .img-section{
+        flex: 1;
+        max-width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .img-section img{
+        width: 100%;
+        max-width:550px; ; 
+        max-height: 80vh;
+        height: auto;
+        object-fit: contain;
+        display: block;
+    }
+    .second-section h2{
+        font-family: 'Times New Roman', Times, serif;
+        font-size: clamp(2.8rem, 7vw, 5.5rem);
+        font-style: normal;
+        text-decoration: solid ;
+        border: 2px solid black;
+        border-radius: 20px;
+        border-style: dashed;
+        border-color: chocolate; 
+        text-decoration-color: bisque;
+        text-decoration-thickness: 3px;
+        margin-bottom: 5px;
+        font-weight: 700;
+        color: darkorange;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+        margin-bottom: 12px;
+        line-height: 1.1; 
+        text-align: center;
+        padding: 20px;
+        
+    }
+    .second-section p{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: clamp(1rem, 2.5vw, 1.25rem);
+        color: chocolate;
+        text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+        max-width: 60ch;
+        margin: 0 0 32px 0;
+        line-height: 1.5;
+
+    }
+    .btnrv{
+        display: inline-block;
+        font-family: sans-serif;
+        font-weight: 500;
+        background-color: darkorange;
+        color: darkred;
+        padding: 10px 20px;
+        border-radius: 10px;
+        text-decoration: none;
+        text-shadow: 10px;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .btnrv:hover{
+        background-color: brown;
+        color: moccasin;
+    }
+    .about-heading{
+        font-family: fantasy;
+        color: red;
+    }
+
+    /* desktop adjustments */
+@media (min-width: 768px) {
+      .second-section {
+        min-height: 92vh;
+        padding: 40px 5%;
+  }
+}
+  
